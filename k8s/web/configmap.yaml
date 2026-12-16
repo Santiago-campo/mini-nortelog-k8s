@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-html
+  namespace: mini-nortelog
+  labels:
+    app: web
+    part-of: mini-nortelog
+data:
+  index.html: |
+    <!doctype html>
+    <meta charset="utf-8">
+    <h1>NorteLog</h1>
+    <p>Desplegado por Santiago</p>
+    <p>13 de diciembre de 2026</p>
