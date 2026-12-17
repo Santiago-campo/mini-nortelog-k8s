@@ -100,7 +100,7 @@ Autorreparación, reparto de carga, escalado, actualización y vuelta atrás, ca
 
 ## Lo que he aprendido
 
-PENDIENTE: 4 o 5 líneas con tus palabras, y qué mejorarías.
+He aprendido a desplegar varios servicios en Kubernetes de forma declarativa y a automatizarlo con un Makefile y GitHub Actions. La prueba de caída de un nodo me enseñó que tener réplicas de la aplicación no basta si el Ingress solo tiene una. También he visto que los datos de local-path se pierden al destruir el clúster. Mejoraría añadiendo réplicas de Traefik y copias de seguridad de PostgreSQL.
 
 ## Autor y licencia
 
