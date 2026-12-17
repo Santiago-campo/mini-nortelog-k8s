@@ -26,7 +26,7 @@ flowchart LR
   end
 ```
 
-PENDIENTE: el enunciado pide Windows y WSL. Ajustar según el entorno real o lo que diga la profesora.
+Nota: el enunciado plantea Windows con WSL2; este proyecto se ha probado en Ubuntu nativo.
 
 ### Interior del clúster
 
@@ -58,7 +58,7 @@ flowchart LR
 
 Probado con Docker 29.4.1, k3d 5.9.0 y kubectl 1.35.10, además de `make` y `curl`.
 
-PENDIENTE: sistema donde se ha probado (WSL2 o Ubuntu nativo) y memoria necesaria.
+Probado en Ubuntu nativo (no en WSL2). El clúster consume aproximadamente 1,3 GiB de RAM.
 
 ## Cómo levantarlo
 
